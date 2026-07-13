@@ -1,0 +1,5 @@
+import{j as o}from"../assets/jsx-runtime.js";import{m as s}from"../assets/proxy.js";import"../useScreenInit.js";const b=({variant:e="primary",children:r,className:t="",...a})=>{const n=()=>{switch(e){case"primary":return"bg-neon-magenta text-white hover:bg-neon-cyan hover:text-arcade-black shadow-[0_0_15px_rgba(255,43,214,0.5)] hover:shadow-[0_0_20px_rgba(34,211,238,0.8)]";case"secondary":return"bg-arcade-navy text-neon-cyan hover:bg-neon-cyan hover:text-arcade-navy shadow-[0_0_10px_rgba(34,211,238,0.3)]";case"danger":return"bg-arcade-black text-neon-green border-2 border-neon-green hover:bg-neon-green hover:text-arcade-black";case"ghost":return"bg-transparent text-neon-yellow hover:bg-neon-yellow/20";default:return"bg-neon-magenta text-white"}};return o.jsx(s.button,{whileHover:{scale:1.05},whileTap:{scale:.95},className:`
+        font-pixel text-xs md:text-sm uppercase px-6 py-3 
+        pixel-border transition-colors duration-200
+        ${n()} ${t}
+      `,...a,children:r})};export{b as P};
